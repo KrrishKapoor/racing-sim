@@ -25,7 +25,7 @@ There is no CI workflow in this repo; run `npm test` and `npm run build` before 
 Cloudflare Pages project `racing-sim` is Git-connected (output `dist`).
 
 - Production: every push to `main` deploys https://racing-sim.pages.dev. Never push or merge to `main` without Krrish's yes.
-- Preview: every pushed branch gets `https://<branch>.racing-sim.pages.dev`. Put it in the PR.
+- Preview: off. Only `main` has ever deployed, and pushing a branch (PR #1) produced no preview build, so preview deployments look disabled in the Pages settings. Turning them on is a settings change for Krrish to approve; until then, PRs have no preview link and should say so.
 
 ## Key folders
 
